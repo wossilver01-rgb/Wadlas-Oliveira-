@@ -1,4 +1,3 @@
-
 <!-- PERFIL PROFISSIONAL - WADLAS OLIVEIRA -->
 
 <h1 align="center">Olá, eu sou Wadlas Oliveira! 👋</h1>
@@ -122,12 +121,12 @@ Universidade Católica de Brasília (UCB)
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=wossilver01-rgb&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wossilver01-rgb&layout=compact&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=wossilver01-rgb&theme=tokyonight" />
 </p>
 
 ---
@@ -135,13 +134,13 @@ Universidade Católica de Brasília (UCB)
 ## 🌐 Vamos nos conectar?
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/wadlas-oliveira-silva-a36685333" target="_blank">
+  <a href="https://www.linkedin.com/in/wadlas-oliveira-silva-a36685333" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:wossilver01@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/SEU_USUARIO" target="_blank">
+  <a href="https://github.com/wossilver01-rgb" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
@@ -155,4 +154,3 @@ Universidade Católica de Brasília (UCB)
 <p align="center">
   Obrigado pela visita! 🚀
 </p>
-
