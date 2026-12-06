@@ -38,5 +38,5 @@ No momento, estou mergulhado nos fundamentos de programação orientada a objeto
 ---
 
 ### 📫 Vamos nos conectar?
-[https://www.linkedin.com/in/wadlas-oliveira-silva-a36685333](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-LINK-AQUI)
-[![wossilver01@gmail.com](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wossilver01@gmail.com)
+(https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/https://www.linkedin.com/in/wadlas-oliveira-silva-a36685333)
+[!](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wossilver01@gmail.com)
