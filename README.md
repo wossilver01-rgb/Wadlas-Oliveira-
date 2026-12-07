@@ -23,10 +23,10 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento **Full Stac
 Acredito que a evolução profissional acontece por meio da prática, da resolução de problemas reais e do aprendizado contínuo.
 
 - 🎓 Ciência da Computação — UCB.
-- 💻 Foco em desenvolvimento de software e tecnologia.
-- 📊 Interesse em análise de dados e inteligência de negócios.
-- 🧠 Aprendizado contínuo e resolução de problemas.
-- 🎯 Objetivo: desenvolver soluções tecnológicas e evoluir profissionalmente na área de TI.
+-  Foco em desenvolvimento de software e tecnologia.
+-  Interesse em análise de dados e inteligência de negócios.
+-  Aprendizado contínuo e resolução de problemas.
+-  Objetivo: desenvolver soluções tecnológicas e evoluir profissionalmente na área de TI.
 
 ---
 
@@ -53,7 +53,7 @@ Acredito que a evolução profissional acontece por meio da prática, da resolu�
 ### Ferramentas e ambiente de desenvolvimento
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,netbeans,maven" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
 </p>
 
 ### Dados e produtividade
@@ -79,19 +79,6 @@ Acredito que a evolução profissional acontece por meio da prática, da resolu�
 
 ---
 
-## 💼 Projetos em destaque
-
-Aqui estão alguns projetos que representam minha evolução prática na programação.
-
-### 🌱 AgroGuard
-Sistema de gestão e controle de propriedades e recursos agrícolas.
-
-- Desenvolvimento utilizando Java e Spring Boot.
-- Aplicação dos conceitos de Programação Orientada a Objetos.
-- Implementação de APIs REST.
-- Integração com banco de dados.
-- Estruturação em camadas e organização do código.
-
 ### 💻 Projetos acadêmicos em Java
 Desenvolvimento de aplicações utilizando Java para praticar lógica de programação, orientação a objetos e desenvolvimento de interfaces.
 
@@ -103,7 +90,7 @@ Desenvolvimento de aplicações utilizando Java para praticar lógica de program
 
 **Bacharelado em Ciência da Computação**
 
-Universidade Católica de Brasília (UCB)
+Universidade Católica de Brasília (UCB) - Cursando
 
 ---
 
@@ -112,23 +99,6 @@ Universidade Católica de Brasília (UCB)
 - **Ciência de Dados — Fundamentos**
   - Universidade Católica de Brasília (UCB).
   - Carga horária: 30 horas.
-
-- **HTML e CSS**
-  - Fundação Bradesco.
-
----
-
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=wossilver01-rgb&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wossilver01-rgb&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=wossilver01-rgb&theme=tokyonight" />
-</p>
-
 ---
 
 ## 🌐 Vamos nos conectar?
@@ -145,12 +115,8 @@ Universidade Católica de Brasília (UCB)
   </a>
 </p>
 
----
+
 
 <p align="center">
-  <i>"Transformando conhecimento em soluções por meio da tecnologia."</i>
-</p>
-
-<p align="center">
-  Obrigado pela visita! 🚀
+  Obrigado pela visita! 
 </p>
